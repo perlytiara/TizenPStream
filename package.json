@@ -1,0 +1,25 @@
+{
+  "name": "tizen-pstream",
+  "appName": "PStream",
+  "version": "1.0.0",
+  "description": "TizenBrew module for P-Stream (pstream.mov) on Samsung Tizen TVs — TV remote support and focus handling for pre-2022 and older Tizen.",
+  "packageType": "mods",
+  "websiteURL": "https://pstream.mov",
+  "main": "dist/userScript.js",
+  "scripts": {
+    "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true}); require('fs').copyFileSync('mods/userScript.js','dist/userScript.js')\"",
+    "prepublishOnly": "npm run build"
+  },
+  "author": "",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind",
+    "MediaTrackNext",
+    "MediaTrackPrevious"
+  ],
+  "license": "MIT"
+}
